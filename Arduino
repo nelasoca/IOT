@@ -5,15 +5,16 @@
 #include <LiquidCrystal_I2C.h>
 
 // ====== KONFIGURASI ======
-const char* ssid = "sabiq";
-const char* wifi_pass = "sabiq123";
+const char* ssid = "iyaa";
+const char* wifi_pass = "nela2005
+";
 
 const char* mqtt_server = "x2.revolusi-it.com";
 const uint16_t mqtt_port = 1883;
 const char* mqtt_user = "usm";
 const char* mqtt_pass = "usmjaya25";
 
-const char* NIM_MCU = "G.231.23.0036";
+const char* NIM_MCU = "G.231.23.0009";
 
 char mqtt_topic[80];
 char mqtt_topic_led[80];
